@@ -312,7 +312,7 @@
 1AA	1E	.
 .	.	2c#i
 !!LO:REP:start=1
-*>B1	*>B1	*>B2
+*>B1	*>B1	*>B1
 =75	=75	=75
 !LO:TX:a:t=[sc]	!LO:TX:a:t=[sc]	!LO:TX:a:t=[sc]
 0A	0D	0d
