@@ -12,7 +12,7 @@
 *Ivox	*Ivox	*Ivox
 *I"Contra	*I"Tenor	*I"Superius
 *I'C	*I'T	*I'S
-*>[A,B,B1,B,C]	*>[A,B,B1,B,C]	*>[A,B,B1,B,C]
+*>[A,B,B1,B,B2]	*>[A,B,B1,B,B2]	*>[A,B,B1,B,B2]
 *>A	*>A	*>A
 *clefF4	*clefGv2	*clefG2
 *k[b-]	*k[b-]	*k[]
@@ -311,21 +311,17 @@
 2D	2F	1d
 1AA	1E	.
 .	.	2c#i
-!!LO:REP:start=1
 *>B1	*>B1	*>B1
 =75	=75	=75
 !LO:TX:a:t=[sc]	!LO:TX:a:t=[sc]	!LO:TX:a:t=[sc]
 0A	0D	0d
-!!LO:REP:end=1
-!!LO:REP:start=2
 =76:|!	=76:|!	=76:|!
-*>C	*>C	*>C
+*>B2	*>B2	*>B2
 2A	1D	2d
 2B	.	2.f
 1c	1C	.
 .	.	4e
 .	.	[2g
-!!LO:REP:open=2
 =77	=77	=77
 2A	2D	4g]
 .	.	4f
